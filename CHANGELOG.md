@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.13 — 2026-04-03
+
+### Français
+
+- Vérification de la connexion au serveur plus fiable.
+
+### العربية
+
+<div dir="rtl">
+
+- التحقق من الاتصال بالخادم أصبح أكثر موثوقية.
+
+</div>
+
 ## 1.1.12 — 2026-04-03
 
 ### Français
