@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.11 — 2026-04-03
+
+### Français
+
+- **Licence** : liste des postes actifs et ajout d'un nouveau poste.
+
+### العربية
+
+<div dir="rtl">
+
+- **الرخصة**: قائمة الأجهزة النشطة وإضافة جهاز جديد.
+
+</div>
+
 ## 1.1.10 — 2026-04-03
 
 ### Français
