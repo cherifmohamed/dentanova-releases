@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.12 — 2026-04-03
+
+### Français
+
+- **Plusieurs postes** : les autres ordinateurs du cabinet peuvent se connecter au poste serveur.
+
+### العربية
+
+<div dir="rtl">
+
+- **عدة أجهزة**: يمكن لحواسيب العيادة الأخرى الاتصال بجهاز الخادم.
+
+</div>
+
 ## 1.1.11 — 2026-04-03
 
 ### Français
