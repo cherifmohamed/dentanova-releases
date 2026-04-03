@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.9 — 2026-04-03
+
+### Français
+
+- Activation de la licence plus fiable.
+
+### العربية
+
+<div dir="rtl">
+
+- تفعيل الرخصة أصبح أكثر موثوقية.
+
+</div>
+
 ## 1.1.7 — 2026-04-03
 
 ### Français
