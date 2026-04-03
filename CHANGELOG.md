@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.10 — 2026-04-03
+
+### Français
+
+- **Installation** : DentaNova se ferme tout seul avant une mise à jour, sans message de fichier bloqué.
+
+### العربية
+
+<div dir="rtl">
+
+- **التثبيت**: يُغلق DentaNova تلقائياً قبل التحديث دون رسالة ملف مقفل.
+
+</div>
+
 ## 1.1.9 — 2026-04-03
 
 ### Français
