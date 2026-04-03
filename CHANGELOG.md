@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.14 — 2026-04-03
+
+### Français
+
+- Le numéro de version s'affiche à la connexion et sur le tableau de bord.
+
+### العربية
+
+<div dir="rtl">
+
+- يظهر رقم الإصدار في شاشة الدخول ولوحة التحكم.
+
+</div>
+
 ## 1.1.13 — 2026-04-03
 
 ### Français
