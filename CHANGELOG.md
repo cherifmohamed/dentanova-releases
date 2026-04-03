@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.15 — 2026-04-03
+
+### Français
+
+- Accès direct aux mises à jour dans les Paramètres.
+
+### العربية
+
+<div dir="rtl">
+
+- وصول مباشر إلى التحديثات في الإعدادات.
+
+</div>
+
 ## 1.1.14 — 2026-04-03
 
 ### Français
