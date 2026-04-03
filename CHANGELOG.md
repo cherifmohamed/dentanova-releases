@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.4 — 2026-04-03
+
+### Français
+
+- Recherche des mises à jour plus fiable.
+
+### العربية
+
+<div dir="rtl">
+
+- البحث عن التحديثات أصبح أكثر موثوقية.
+
+</div>
+
 ## 1.1.3 — 2026-04-03
 
 ### Français
