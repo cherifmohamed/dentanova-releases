@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.18 — 2026-04-04
+
+### Français
+
+- **Utilisateurs** : lien entre un compte et un dentiste, avec contrôle des doublons.
+
+### العربية
+
+<div dir="rtl">
+
+- **المستخدمون**: ربط الحساب بطبيب أسنان مع التحقق من التكرار.
+
+</div>
+
 ## 1.1.17 — 2026-04-04
 
 ### Français
