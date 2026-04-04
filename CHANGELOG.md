@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.16 — 2026-04-04
+
+### Français
+
+- Connexion au serveur plus fiable au démarrage.
+
+### العربية
+
+<div dir="rtl">
+
+- الاتصال بالخادم عند بدء التشغيل أصبح أكثر موثوقية.
+
+</div>
+
 ## 1.1.15 — 2026-04-03
 
 ### Français
