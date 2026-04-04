@@ -1,5 +1,21 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.17 — 2026-04-04
+
+### Français
+
+- **Recherche** : filtres avancés pour les dentistes, les traitements et les utilisateurs.
+- Indicateurs de chargement plus clairs.
+
+### العربية
+
+<div dir="rtl">
+
+- **البحث**: مرشحات متقدمة لأطباء الأسنان والعلاجات والمستخدمين.
+- مؤشرات تحميل أوضح.
+
+</div>
+
 ## 1.1.16 — 2026-04-04
 
 ### Français
