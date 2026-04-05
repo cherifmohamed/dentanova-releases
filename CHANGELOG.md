@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.22 — 2026-04-05
+
+### Français
+
+- **Installation** : le dossier de l'installation précédente est retrouvé automatiquement.
+
+### العربية
+
+<div dir="rtl">
+
+- **التثبيت**: يُكتشف مجلد التثبيت السابق تلقائياً.
+
+</div>
+
 ## 1.1.21 — 2026-04-05
 
 ### Français
