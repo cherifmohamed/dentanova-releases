@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.21 — 2026-04-05
+
+### Français
+
+- **Installation** : une mise à jour reprend vos réglages existants.
+
+### العربية
+
+<div dir="rtl">
+
+- **التثبيت**: يحتفظ التحديث بإعداداتك الحالية.
+
+</div>
+
 ## 1.1.20 — 2026-04-05
 
 ### Français
