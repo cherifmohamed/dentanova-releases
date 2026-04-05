@@ -1,5 +1,21 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.19 — 2026-04-05
+
+### Français
+
+- **Rendez-vous** : les traitements prévus sont affichés.
+- Application plus stable avec plusieurs postes.
+
+### العربية
+
+<div dir="rtl">
+
+- **المواعيد**: عرض العلاجات المبرمجة.
+- تطبيق أكثر استقراراً مع عدة أجهزة.
+
+</div>
+
 ## 1.1.18 — 2026-04-04
 
 ### Français
