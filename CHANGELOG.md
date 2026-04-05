@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.20 — 2026-04-05
+
+### Français
+
+- Démarrage et sauvegarde plus fiables.
+
+### العربية
+
+<div dir="rtl">
+
+- بدء التشغيل والنسخ الاحتياطي أصبحا أكثر موثوقية.
+
+</div>
+
 ## 1.1.19 — 2026-04-05
 
 ### Français
