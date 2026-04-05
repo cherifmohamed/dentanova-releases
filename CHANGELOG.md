@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.23 — 2026-04-05
+
+### Français
+
+- Reprise des réglages plus fiable lors d'une mise à jour.
+
+### العربية
+
+<div dir="rtl">
+
+- استعادة الإعدادات عند التحديث أصبحت أكثر موثوقية.
+
+</div>
+
 ## 1.1.22 — 2026-04-05
 
 ### Français
