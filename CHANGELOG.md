@@ -1,5 +1,23 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.24 — 2026-04-06
+
+### Français
+
+- **Traitements** : coefficient par acte.
+- **Factures** : la facture créée s'affiche tout de suite.
+- Page Licence améliorée.
+
+### العربية
+
+<div dir="rtl">
+
+- **العلاجات**: معامل لكل إجراء.
+- **الفواتير**: تظهر الفاتورة فور إنشائها.
+- تحسين صفحة الرخصة.
+
+</div>
+
 ## 1.1.23 — 2026-04-05
 
 ### Français
