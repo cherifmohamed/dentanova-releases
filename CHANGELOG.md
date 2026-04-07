@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.26 — 2026-04-07
+
+### Français
+
+- **Photos et radios** : enregistrement plus fiable des fichiers du patient.
+
+### العربية
+
+<div dir="rtl">
+
+- **الصور والأشعة**: حفظ ملفات المريض أصبح أكثر موثوقية.
+
+</div>
+
 ## 1.1.25 — 2026-04-07
 
 ### Français
