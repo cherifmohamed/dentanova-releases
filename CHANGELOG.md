@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.27 — 2026-04-08
+
+### Français
+
+- **Rapports** : saisie simplifiée, le titre n'est plus demandé.
+
+### العربية
+
+<div dir="rtl">
+
+- **التقارير**: إدخال مبسّط، لم يعد العنوان مطلوباً.
+
+</div>
+
 ## 1.1.26 — 2026-04-07
 
 ### Français
