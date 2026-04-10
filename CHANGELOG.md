@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.28 — 2026-04-10
+
+### Français
+
+- **Stock** : nouvelles pages pour les factures d'achat, les bons de consommation et les mouvements de stock.
+
+### العربية
+
+<div dir="rtl">
+
+- **المخزون**: صفحات جديدة لفواتير الشراء وسندات الاستهلاك وحركات المخزون.
+
+</div>
+
 ## 1.1.27 — 2026-04-08
 
 ### Français
