@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.29 — 2026-04-13
+
+### Français
+
+- Présentation améliorée de plusieurs écrans.
+
+### العربية
+
+<div dir="rtl">
+
+- تحسين عرض عدة شاشات.
+
+</div>
+
 ## 1.1.28 — 2026-04-10
 
 ### Français
