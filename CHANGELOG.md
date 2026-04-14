@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.30 — 2026-04-14
+
+### Français
+
+- Écrans plus simples à utiliser.
+
+### العربية
+
+<div dir="rtl">
+
+- شاشات أسهل في الاستعمال.
+
+</div>
+
 ## 1.1.29 — 2026-04-13
 
 ### Français
