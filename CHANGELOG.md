@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.31 — 2026-04-15
+
+### Français
+
+- **Stock** : calcul des quantités plus précis après une consommation.
+
+### العربية
+
+<div dir="rtl">
+
+- **المخزون**: حساب أدق للكميات بعد الاستهلاك.
+
+</div>
+
 ## 1.1.30 — 2026-04-14
 
 ### Français
