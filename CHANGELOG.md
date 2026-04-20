@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.35 — 2026-04-20
+
+### Français
+
+- Corrections et améliorations.
+
+### العربية
+
+<div dir="rtl">
+
+- إصلاحات وتحسينات.
+
+</div>
+
 ## 1.1.34 — 2026-04-20
 
 ### Français
