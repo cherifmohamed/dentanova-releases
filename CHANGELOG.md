@@ -1,5 +1,27 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.54 — 2026-05-05
+
+### Français
+
+- **Agenda** : légende des dentistes toujours visible et rendez-vous plus simples à gérer.
+- **Factures** : plusieurs factures réunies dans un seul PDF.
+- **Factures** : choix du prescripteur dans les Paramètres.
+- Installation plus simple : PostgreSQL est mieux détecté.
+- Nouvel écran de connexion.
+
+### العربية
+
+<div dir="rtl">
+
+- **المواعيد**: مفتاح ألوان الأطباء ظاهر دائماً وإدارة أسهل للمواعيد.
+- **الفواتير**: جمع عدة فواتير في ملف PDF واحد.
+- **الفواتير**: اختيار الطبيب الواصف في الإعدادات.
+- تثبيت أسهل: اكتشاف أفضل لـ PostgreSQL.
+- شاشة دخول جديدة.
+
+</div>
+
 ## 1.1.39 — 2026-04-20
 
 ### Français
