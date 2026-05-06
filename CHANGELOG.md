@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.55 — 2026-05-06
+
+### Français
+
+- Un message clair s'affiche quand une recherche ne donne aucun résultat.
+
+### العربية
+
+<div dir="rtl">
+
+- تظهر رسالة واضحة عندما لا يعطي البحث أي نتيجة.
+
+</div>
+
 ## 1.1.54 — 2026-05-05
 
 ### Français
