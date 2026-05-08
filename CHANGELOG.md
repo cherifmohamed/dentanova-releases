@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.56 — 2026-05-08
+
+### Français
+
+- **Fiche patient** : boutons Enregistrer et Annuler toujours au même endroit.
+
+### العربية
+
+<div dir="rtl">
+
+- **ملف المريض**: زرا الحفظ والإلغاء في المكان نفسه دائماً.
+
+</div>
+
 ## 1.1.55 — 2026-05-06
 
 ### Français
