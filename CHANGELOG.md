@@ -1,5 +1,21 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.57 — 2026-05-09
+
+### Français
+
+- **Factures** : deux impressions au choix, client ou remboursement.
+- L'installateur refuse de remplacer DentaNova par une version plus ancienne.
+
+### العربية
+
+<div dir="rtl">
+
+- **الفواتير**: طباعة بصيغتين، للزبون أو للتعويض.
+- يرفض برنامج التثبيت استبدال DentaNova بإصدار أقدم.
+
+</div>
+
 ## 1.1.56 — 2026-05-08
 
 ### Français
