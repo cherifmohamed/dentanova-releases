@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.58 — 2026-05-10
+
+### Français
+
+- **Patients** : recherche par solde impayé et par âge.
+
+### العربية
+
+<div dir="rtl">
+
+- **المرضى**: البحث حسب المبلغ غير المدفوع والعمر.
+
+</div>
+
 ## 1.1.57 — 2026-05-09
 
 ### Français
