@@ -1,5 +1,21 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.60 — 2026-05-26
+
+### Français
+
+- Un dentiste ou un patient supprimé garde son historique.
+- Textes français corrigés dans les visites.
+
+### العربية
+
+<div dir="rtl">
+
+- يحتفظ الطبيب أو المريض المحذوف بسجله.
+- تصحيح النصوص الفرنسية في الزيارات.
+
+</div>
+
 ## 1.1.59 — 2026-05-25
 
 ### Français
