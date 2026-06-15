@@ -1,5 +1,23 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.61 — 2026-06-15
+
+### Français
+
+- **Licence** : nouvelles formules Starter, Pro et Clinic.
+- Sécurité renforcée et démarrage plus fiable.
+- Corrections d'affichage.
+
+### العربية
+
+<div dir="rtl">
+
+- **الرخصة**: صيغ جديدة Starter وPro وClinic.
+- تعزيز الأمان وبدء تشغيل أكثر موثوقية.
+- تصحيحات في العرض.
+
+</div>
+
 ## 1.1.60 — 2026-05-26
 
 ### Français
