@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.63 — 2026-06-16
+
+### Français
+
+- **Licence** : reconnaissance du poste plus fiable.
+
+### العربية
+
+<div dir="rtl">
+
+- **الرخصة**: التعرف على الجهاز أصبح أكثر موثوقية.
+
+</div>
+
 ## 1.1.62 — 2026-06-16
 
 ### Français
