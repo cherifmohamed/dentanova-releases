@@ -1,5 +1,21 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.62 — 2026-06-16
+
+### Français
+
+- **Licence** : un même ordinateur n'est plus compté deux fois.
+- Service DentaNova plus fiable au démarrage de Windows.
+
+### العربية
+
+<div dir="rtl">
+
+- **الرخصة**: لم يعد الحاسوب نفسه يُحتسب مرتين.
+- خدمة DentaNova أكثر موثوقية عند بدء Windows.
+
+</div>
+
 ## 1.1.61 — 2026-06-15
 
 ### Français
