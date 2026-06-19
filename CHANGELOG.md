@@ -1,5 +1,23 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.64 — 2026-06-19
+
+### Français
+
+- **Agenda** : rendez-vous possibles sur toute la journée.
+- **Droits** : les permissions de chaque rôle sont mieux respectées.
+- **Licence** : l'état affiché suit la date d'expiration.
+
+### العربية
+
+<div dir="rtl">
+
+- **المواعيد**: إمكانية الحجز طوال اليوم.
+- **الصلاحيات**: احترام أفضل لصلاحيات كل دور.
+- **الرخصة**: الحالة المعروضة تتبع تاريخ الانتهاء.
+
+</div>
+
 ## 1.1.63 — 2026-06-16
 
 ### Français
