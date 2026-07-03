@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.65 — 2026-07-03
+
+### Français
+
+- Sécurité renforcée à l'installation.
+
+### العربية
+
+<div dir="rtl">
+
+- تعزيز الأمان عند التثبيت.
+
+</div>
+
 ## 1.1.64 — 2026-06-19
 
 ### Français
