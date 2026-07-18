@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.68 — 2026-07-18
+
+### Français
+
+- La session reste ouverte sans déconnexion inattendue.
+
+### العربية
+
+<div dir="rtl">
+
+- تبقى الجلسة مفتوحة دون انقطاع مفاجئ.
+
+</div>
+
 ## 1.1.67 — 2026-07-18
 
 ### Français
