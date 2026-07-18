@@ -1,5 +1,23 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.66 — 2026-07-18
+
+### Français
+
+- **Salle d'attente** : filtres pour retrouver un patient.
+- **Utilisateurs** : l'adresse e-mail devient facultative ; un administrateur peut changer un mot de passe.
+- Mots de passe mieux protégés et messages d'erreur plus clairs.
+
+### العربية
+
+<div dir="rtl">
+
+- **غرفة الانتظار**: مرشحات للعثور على مريض.
+- **المستخدمون**: البريد الإلكتروني أصبح اختيارياً؛ ويمكن للمسؤول تغيير كلمة المرور.
+- حماية أفضل لكلمات المرور ورسائل خطأ أوضح.
+
+</div>
+
 ## 1.1.65 — 2026-07-03
 
 ### Français
