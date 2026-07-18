@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.67 — 2026-07-18
+
+### Français
+
+- **Fiche patient** : rendez-vous possibles sur toute la journée.
+
+### العربية
+
+<div dir="rtl">
+
+- **ملف المريض**: إمكانية الحجز طوال اليوم.
+
+</div>
+
 ## 1.1.66 — 2026-07-18
 
 ### Français
