@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.69 — 2026-07-31
+
+### Français
+
+- **Salle d'attente** : annonce vocale à l'appel d'un patient.
+
+### العربية
+
+<div dir="rtl">
+
+- **غرفة الانتظار**: إعلان صوتي عند مناداة المريض.
+
+</div>
+
 ## 1.1.68 — 2026-07-18
 
 ### Français
