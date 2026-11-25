@@ -1,5 +1,31 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.1.70 — 2026-11-25
+
+### Français
+
+- **Nouvelle interface** : tous les écrans sont redessinés, en français et en arabe.
+- **Patient sans rendez-vous** : ajout direct en salle d'attente.
+- **Annonce vocale** : « Appeler » annonce le patient et le cabinet, en français ou en arabe.
+- **Agenda** : glissez sur un créneau libre pour choisir le début et la fin du rendez-vous.
+- **Impressions** : factures client et CASNOS, reçus et ordonnances plus lisibles.
+- **Poids du patient** dans le dossier et sur l'ordonnance.
+- **Stock, rapports et notifications** : nouvelles pages.
+
+### العربية
+
+<div dir="rtl">
+
+- **واجهة جديدة**: إعادة تصميم كل الشاشات بالفرنسية والعربية.
+- **مريض بدون موعد**: إضافة مباشرة إلى غرفة الانتظار.
+- **الإعلان الصوتي**: زر المناداة يعلن اسم المريض والعيادة بالفرنسية أو العربية.
+- **المواعيد**: اسحب على وقت فارغ لاختيار بداية الموعد ونهايته.
+- **الطباعة**: فواتير الزبون وCASNOS والوصولات والوصفات أصبحت أوضح.
+- **وزن المريض** في الملف وعلى الوصفة.
+- **المخزون والتقارير والإشعارات**: صفحات جديدة.
+
+</div>
+
 ## 1.1.69 — 2026-07-31
 
 ### Français
