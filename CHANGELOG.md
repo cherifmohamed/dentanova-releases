@@ -1,5 +1,23 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.2.2 — 2026-11-27
+
+### Français
+
+- **Horaires d'ouverture** : réglez les jours et les heures du cabinet ; l'agenda les suit.
+- **Vos écrans gardent leur état** : filtres, onglet et brouillon sont retrouvés au retour.
+- **Mises à jour** : nouvel onglet dans les Paramètres, avec les nouveautés et la vérification du fichier.
+
+### العربية
+
+<div dir="rtl">
+
+- **أوقات العمل**: حدد أيام العيادة وساعاتها ويتبعها جدول المواعيد.
+- **تحتفظ الشاشات بحالتها**: تجد المرشحات وعلامة التبويب والمسودة عند العودة.
+- **التحديثات**: علامة تبويب جديدة في الإعدادات تعرض المستجدات وتتحقق من الملف.
+
+</div>
+
 ## 1.1.70 — 2026-11-25
 
 ### Français
