@@ -1,5 +1,27 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.2.4 — 2026-11-30
+
+### Français
+
+- **Nouveau patient** : même formulaire que la fiche, avec ajout direct en salle d'attente.
+- **Dentiste par défaut** du cabinet, dans les Paramètres.
+- **Prochain rendez-vous** : à fixer depuis la salle d'attente, à la fin des soins.
+- **Fin des soins** : au choix du cabinet, avec ou sans visite obligatoire.
+- **Assistant** : ce rôle peut créer un patient.
+
+### العربية
+
+<div dir="rtl">
+
+- **مريض جديد**: النموذج نفسه المستعمل في الملف مع إضافة مباشرة إلى غرفة الانتظار.
+- **الطبيب الافتراضي** للعيادة في الإعدادات.
+- **الموعد القادم**: يُحدد من غرفة الانتظار عند نهاية العلاج.
+- **نهاية العلاج**: مع زيارة إلزامية أو بدونها حسب اختيار العيادة.
+- **المساعد**: يمكن لهذا الدور إنشاء مريض.
+
+</div>
+
 ## 1.2.3 — 2026-11-28
 
 ### Français
