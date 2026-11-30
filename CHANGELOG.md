@@ -1,5 +1,19 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.2.5 — 2026-11-30
+
+### Français
+
+- **Salle d'attente** : une arrivée sans rendez-vous n'est plus ajoutée comme un rendez-vous.
+
+### العربية
+
+<div dir="rtl">
+
+- **غرفة الانتظار**: لم يعد الوصول بدون موعد يُضاف كموعد.
+
+</div>
+
 ## 1.2.4 — 2026-11-30
 
 ### Français
