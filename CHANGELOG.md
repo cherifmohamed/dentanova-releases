@@ -1,5 +1,23 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.2.6 — 2026-12-14
+
+### Français
+
+- **Salle d'attente** : téléphone du patient sur sa carte ; un patient peut être retiré de la liste.
+- **Mises à jour** : chaque poste se met à jour depuis le serveur du cabinet, sans mot de passe Windows.
+- **Sécurité** : une sauvegarde est faite avant chaque mise à jour ; en cas d'échec, DentaNova revient à la version précédente.
+
+### العربية
+
+<div dir="rtl">
+
+- **غرفة الانتظار**: هاتف المريض على بطاقته؛ ويمكن إزالة مريض من القائمة.
+- **التحديثات**: يُحدَّث كل جهاز من خادم العيادة دون كلمة مرور Windows.
+- **الأمان**: تُنشأ نسخة احتياطية قبل كل تحديث؛ وعند الفشل يعود DentaNova إلى الإصدار السابق.
+
+</div>
+
 ## 1.2.5 — 2026-11-30
 
 ### Français
