@@ -1,5 +1,25 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.2.7 — 2026-12-24
+
+### Français
+
+- **Schéma dentaire** : nouveau dessin réaliste des dents, adulte et temporaire, avec les soins par face.
+- **Vue d'ensemble** : le schéma du patient s'affiche dès l'ouverture de la fiche ; un clic sur une dent l'ouvre.
+- **Plan de traitement** : actes par séance, passage direct à la visite et devis à imprimer, en français ou en arabe.
+- **Droits** : voir, créer, modifier, réaliser et imprimer un plan se règlent par rôle.
+
+### العربية
+
+<div dir="rtl">
+
+- **مخطط الأسنان**: رسم جديد واقعي للأسنان الدائمة واللبنية مع العلاجات حسب كل سطح.
+- **نظرة عامة**: يظهر مخطط المريض عند فتح الملف؛ والنقر على سن يفتحه.
+- **خطة العلاج**: إجراءات حسب الجلسات، انتقال مباشر إلى الزيارة، وتقدير تكلفة للطباعة بالفرنسية أو العربية.
+- **الصلاحيات**: عرض الخطة وإنشاؤها وتعديلها وإنجازها وطباعتها تُضبط لكل دور.
+
+</div>
+
 ## 1.2.6 — 2026-12-14
 
 ### Français
