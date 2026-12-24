@@ -1,5 +1,27 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.2.8 — 2026-12-24
+
+### Français
+
+- **Important — à faire une seule fois** : les postes en version 1.2.7 ou plus ancienne ne verront plus les mises à jour. Téléchargez DentaNova-Setup.exe et installez-le une fois à la main, d'abord sur le serveur, puis sur chaque poste. Vos données sont conservées.
+- **Mises à jour** : ensuite, chaque nouvelle version est de nouveau proposée dans DentaNova, comme avant.
+- **Sécurité** : l'origine et l'intégrité de chaque fichier sont vérifiées avant l'installation ; un fichier modifié est refusé.
+- **Nouveautés en arabe** : les nouveautés de chaque version s'affichent en français ou en arabe, selon la langue de DentaNova.
+- **Installation à côté d'autres logiciels** : l'installateur n'arrête plus que DentaNova. Si le port 8080 est déjà pris, il choisit le port libre suivant et l'affiche à la fin. Une mise à jour garde le port configuré.
+
+### العربية
+
+<div dir="rtl">
+
+- **مهم — مرة واحدة فقط**: الأجهزة ذات الإصدار 1.2.7 أو أقدم لن ترى التحديثات بعد الآن. نزّل DentaNova-Setup.exe وثبّته يدوياً مرة واحدة، على الخادم أولاً ثم على كل جهاز. تبقى بياناتك محفوظة.
+- **التحديثات**: بعد ذلك، يُعرض كل إصدار جديد داخل DentaNova كما في السابق.
+- **الأمان**: يُتحقق من مصدر كل ملف وسلامته قبل التثبيت؛ ويُرفض أي ملف معدّل.
+- **المستجدات بالعربية**: تظهر مستجدات كل إصدار بالفرنسية أو العربية حسب لغة DentaNova.
+- **التثبيت إلى جانب برامج أخرى**: لم يعد المثبّت يوقف سوى DentaNova. إذا كان المنفذ 8080 مستعملاً، يختار المنفذ الحر التالي ويعرضه في النهاية. ويحتفظ التحديث بالمنفذ المضبوط.
+
+</div>
+
 ## 1.2.7 — 2026-12-24
 
 ### Français
