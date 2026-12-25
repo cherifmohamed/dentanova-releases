@@ -1,5 +1,27 @@
 # DentaNova — Nouveautés / المستجدات
 
+## 1.2.9 — 2026-12-25
+
+### Français
+
+- **Droits sur les documents** : ordonnances, certificats, comptes rendus, expertises, orientations, notes, médias, suivis et rappels ont chacun leurs droits (voir, créer, modifier, supprimer) dans Utilisateurs > Rôles. Chaque rôle garde les droits qu'il a déjà sur les visites.
+- **Comptes rendus et rapports financiers** : ce sont maintenant deux droits séparés.
+- **Fichiers patients** : DentaNova accepte les fichiers JPEG, PNG, WEBP, PDF et DICOM, et vérifie leur contenu. Un autre fichier est refusé avec un message clair.
+- **Licence** : chaque poste prouve maintenant son identité au portail de licences. Mettez à jour le serveur et tous les postes pour retrouver la page Licence complète.
+- **Sécurité** : les composants internes de DentaNova sont mis à jour.
+
+### العربية
+
+<div dir="rtl">
+
+- **صلاحيات الوثائق**: أصبح لكل من الوصفات والشهادات والتقارير الطبية والخبرات والإحالات والملاحظات والوسائط والمتابعات والتذكيرات صلاحياته الخاصة (عرض، إنشاء، تعديل، حذف) في المستخدمون > الأدوار. يحتفظ كل دور بالصلاحيات التي يملكها حالياً على الزيارات.
+- **التقارير الطبية والتقارير المالية**: أصبحت لكل منهما صلاحية منفصلة.
+- **ملفات المرضى**: يقبل DentaNova ملفات JPEG وPNG وWEBP وPDF وDICOM ويتحقق من محتواها. ويُرفض أي ملف آخر برسالة واضحة.
+- **الترخيص**: يثبت كل جهاز الآن هويته لبوابة التراخيص. حدّث الخادم وجميع الأجهزة لاستعادة صفحة الترخيص كاملة.
+- **الأمان**: تم تحديث المكونات الداخلية لـ DentaNova.
+
+</div>
+
 ## 1.2.8 — 2026-12-24
 
 ### Français
